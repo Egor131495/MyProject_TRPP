@@ -1,2 +1,1 @@
-print("URA")
 print("Egor")
